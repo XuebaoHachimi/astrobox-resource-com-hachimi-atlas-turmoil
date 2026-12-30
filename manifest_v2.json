@@ -1,0 +1,142 @@
+{
+  "item": {
+    "id": "com.hachimi.atlas.turmoil",
+    "restype": "other",
+    "name": "石油大亨",
+    "description": "**左边的公司刚把收购价抬到 1.45 美元，右边只出 1.27。你把马车都派去了左边。等第一车油送到，右边的价格又涨了。**\n\n**核心亮点**\n\n1. **从第一口井开始**  \n   在地图上挑块地，派探油人去找油。他一挥手，就把井架拖过去，从井口往下拉管。放大镜旁能看到这段管子要花多少钱。井里出了油，往上滑动油价牌就能派车，长按加号能让整支车队一起出发。\n\n2. **今天卖，还是先存起来？**  \n   两边的报价都低，可以先建储油罐，等行情回暖。油井出油太快，马车运不过来，溢出的油还会招来罚单。收工后翻开账本，对照油价曲线和两家公司的成交均价，看看这次有没有卖在好时候。\n\n3. **用油钱竞选镇长**  \n   经典竞赛有四个区域、160 块地，最长 40 年。回镇升级设备、竞拍土地，再把赚来的钱换成股份。拍卖的指针一路往下走，越晚叫停越便宜，就怕对手先拍板。\n\n**可选扩展**\n\n本体包含完整经典竞赛、专家模式、自选种子单局和本地每日挑战。「热力沸腾」「深入地下」是可选 DLC，需在 AtlasHub 分别购买。两组截图的第 9 至 12 张均含扩展演示。\n\n简体中文，离线单人，支持单指操作与横竖屏切换。进度保存在手环本地。手环版无音频，地形、对手和部分规则按腕端玩法调整，不与其他平台互通。\n\n**适配手环型号与固件版本**\n\n- 小米手环 9（N66）　3.1.17、3.1.32、3.1.35\n- 小米手环 9 Pro（N67）　3.1.175、3.1.187、3.1.190\n- 小米手环 10（O66）　3.1.26、3.1.28、3.1.33\n- 小米手环 10 Pro（P67）　3.101.028、3.101.036、3.101.043\n- 小米手环 11（Q66）　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n\n**购买须知**\n\n- 这是《石油大亨》非官方手环版，本体需付费。购买前请核对手环型号、固件版本和手环尾号。点击「安装」不会自动扣款。\n- 每份授权绑定 1 只手环。同一只手环重置或卸载重装后，登录原 AtlasHub 账号即可免费恢复授权。换另一只手环需重新购买。\n- 数字授权发放后，原则上不支持无理由退款。如遇重复扣款、授权未到账或安装失败，可在 AtlasHub「我的」→「关于 AtlasHub」→「反馈与工单」联系售后。\n\n**安装与激活**\n\n1. 在 AstroBox「插件」页搜索并安装 AtlasHub，通过蓝牙连接手环。\n2. 回到本页点「安装」，在插件面板点「打开 AtlasHub」并登录。首次使用请在「手环」页添加设备，按提示安装或更新表盘管理器。\n3. 进入《石油大亨》详情页，核对手环尾号，购买本体后点「安装」。已有授权可直接安装。\n4. 蓝牙传输完成后，在手环上切换到 AtlasHub 表盘，点《石油大亨》图标即可离线游玩。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-pro-8.png",
+      "media/09-pro-9.png",
+      "media/10-pro-10.png",
+      "media/11-pro-11.png",
+      "media/12-pro-12.png",
+      "media/13-narrow-1.png",
+      "media/14-narrow-2.png",
+      "media/15-narrow-3.png",
+      "media/16-narrow-4.png",
+      "media/17-narrow-5.png",
+      "media/18-narrow-6.png",
+      "media/19-narrow-7.png",
+      "media/20-narrow-8.png",
+      "media/21-narrow-9.png",
+      "media/22-narrow-10.png",
+      "media/23-narrow-11.png",
+      "media/24-narrow-12.png",
+      "media/25-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "easejun",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=hachimi.turmoil",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架《石油大亨》AtlasHub 手环版。从经典竞赛开局，派探油人定位油田，架井铺管，按两家公司的报价派车卖油。还可以升级设备、竞拍土地和股份。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "hachimi.turmoil"
+      }
+    }
+  }
+}
